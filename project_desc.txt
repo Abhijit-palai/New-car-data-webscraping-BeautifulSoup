@@ -1,0 +1,84 @@
+
+Your project should include the complete data analytics workflow:
+Data Collection using Requests + BeautifulSoup
+Use Headers wherever required
+Scrape data from multiple pages (if available)
+Change URLs dynamically wherever required
+Data Cleaning using Pandas and Regular Expressions
+Feature Engineering
+Exploratory Data Analysis (EDA)
+Business Insights
+Business Recommendations
+
+
+Project 2 -  New Car Market Analysis
+Website:
+https://www.carwale.com/
+
+Example:
+https://www.carwale.com/tata-cars/
+Objective
+Scrape all available car brands.
+Change the URL dynamically for every brand and collect the data.
+Extract:- 
+Car Name
+Brand
+Price
+Fuel Type
+Transmission
+Engine
+Mileage
+Seating Capacity
+User Rating
+Data Cleaning:-
+Remove currency symbols
+Convert prices into numeric
+Extract engine capacity
+Extract mileage
+Convert ratings into float
+Analysis:-
+Brand-wise average price
+Fuel type comparison
+Manual vs Automatic
+Mileage comparison
+Engine comparison
+Most expensive brands
+Cheapest brands
+Rating analysis
+Premium vs Budget cars
+
+
+Common Requirements (Mandatory)
+1. Web Scraping
+Use Requests and BeautifulSoup
+Use HTTP Headers wherever required
+Scrape data from multiple pages (where applicable)
+Dynamically change URLs (brand/page/city/category) wherever applicable
+2. Data Cleaning
+Handle missing values
+Remove duplicates
+Use Regular Expressions for at least 5 data-cleaning or extraction tasks
+Convert data into appropriate data types
+3. Feature Engineering
+Create at least 3 new columns from the scraped data.
+4. Exploratory Data Analysis
+Include:
+Univariate Analysis
+Bivariate Analysis
+Multivariate Analysis
+At least 8 visualizations
+5. Business Questions
+Answer 10 business questions using your analysis.
+6. Business Insights
+Write 8 meaningful insights.
+7. Recommendations
+Provide 5 actionable recommendations based on your findings.
+
+Submissions:
+Jupyter Notebook (.ipynb)
+ Scraped Dataset (.csv)
+ Cleaned Dataset (.csv)
+ Visualizations
+ Business Questions with Answers
+ Business Insights
+ Recommendations
