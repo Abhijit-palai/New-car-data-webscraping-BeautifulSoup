@@ -1,0 +1,50 @@
+car_name,brand,price,fuel_type,transmission,engine,mileage,power_bhp,seating_capacity,user_rating,engine_min,engine_max,engine_avg,engine_cc,battery_kwh,power_min,power_max,power_avg,mileage_min,mileage_max,mileage_avg,mileage_kmpl,range_km
+Tata Sierra EV,Tata,18.79,Electric,Automatic,63 to 75  kWh,535 to 665  km/charge,138 to 235,5,4.9,63.0,75.0,69.0,,69.0,138.0,235.0,186.5,535.0,665.0,600.0,,600.0
+Tata Sierra,Tata,11.49,Petrol & Diesel,Manual & Automatic,1497 to 1498  cc,15 to 21  kmpl,105 to 158,5,4.7,1497.0,1498.0,1497.5,1497.5,,105.0,158.0,131.5,15.0,21.0,18.0,18.0,
+Tata Punch,Tata,5.7,Petrol & CNG,Manual & Automatic,1199,—,72 to 118,5,4.7,1199.0,1199.0,1199.0,1199.0,,72.0,118.0,95.0,,,,,
+Tata Nexon,Tata,7.4,"Petrol, CNG & Diesel",Automatic & Manual,1199 to 1497,—,99 to 118,5,4.6,1199.0,1497.0,1348.0,1348.0,,99.0,118.0,108.5,,,,,
+Tata Tiago,Tata,4.7,Petrol & CNG,Manual & Automatic,1199,—,74 to 85,5,4.5,1199.0,1199.0,1199.0,1199.0,,74.0,85.0,79.5,,,,,
+Tata Punch EV,Tata,8.09,Electric,Automatic,30 to 40  kWh,355 to 468  km/charge,87 to 127,5,4.6,30.0,40.0,35.0,,35.0,87.0,127.0,107.0,355.0,468.0,411.5,,411.5
+Tata Harrier,Tata,13.0,Diesel & Petrol,Manual & Automatic,1498 to 1956  cc,17  kmpl,168,5,4.7,1498.0,1956.0,1727.0,1727.0,,168.0,168.0,168.0,17.0,17.0,17.0,17.0,
+Tata Altroz,Tata,6.3,"Petrol, CNG & Diesel",Manual & Automatic,1199 to 1497,—,72 to 89,5,4.7,1199.0,1497.0,1348.0,1348.0,,72.0,89.0,80.5,,,,,
+Tata Tiago EV,Tata,5.84,Electric,Automatic,19.2 to 24  kWh,170 to 215  km/charge,60 to 74,5,4.6,19.2,24.0,21.6,,21.6,60.0,74.0,67.0,170.0,215.0,192.5,,192.5
+Tata Curvv,Tata,9.76,Petrol & Diesel,Manual & Automatic,1199 to 1497  cc,—,116 to 123,5,4.7,1199.0,1497.0,1348.0,1348.0,,116.0,123.0,119.5,,,,,
+Tata Nexon EV,Tata,12.49,Electric,Automatic,30 to 45,325 to 489,127 to 143,5,4.4,30.0,45.0,37.5,,37.5,127.0,143.0,135.0,325.0,489.0,407.0,,407.0
+Tata Safari,Tata,13.4,Diesel & Petrol,Manual & Automatic,1498 to 1956,14 to 16,168,7,4.7,1498.0,1956.0,1727.0,1727.0,,168.0,168.0,168.0,14.0,16.0,15.0,15.0,
+Tata Harrier EV,Tata,21.69,Electric,Automatic,65 to 75  kWh,538 to 627  km/charge,235 to 313,5,4.6,65.0,75.0,70.0,,70.0,235.0,313.0,274.0,538.0,627.0,582.5,,582.5
+Tata Curvv EV,Tata,16.99,Electric,Automatic,55  kWh,502  km/charge,165,5,4.5,55.0,55.0,55.0,,55.0,165.0,165.0,165.0,502.0,502.0,502.0,,502.0
+Tata Tigor,Tata,5.55,CNG & Petrol,Automatic & Manual,1199,19 to 20,72 to 84,5,4.5,1199.0,1199.0,1199.0,1199.0,,72.0,84.0,78.0,19.0,20.0,19.5,19.5,
+Tata Tigor EV,Tata,12.49,Electric,Automatic,26,315,74,5,3.8,26.0,26.0,26.0,,26.0,74.0,74.0,74.0,315.0,315.0,315.0,,315.0
+Maruti Grand Vitara,Maruti Suzuki,10.77,"Petrol, Hybrid & CNG",Automatic & Manual,1462 to 1490,20 to 28,87 to 114,5,4.5,1462.0,1490.0,1476.0,1476.0,,87.0,114.0,100.5,20.0,28.0,24.0,24.0,
+Maruti Fronx,Maruti Suzuki,6.85,Petrol & CNG,Manual & Automatic,998 to 1197,20 to 23,76 to 99,5,4.6,998.0,1197.0,1097.5,1097.5,,76.0,99.0,87.5,20.0,23.0,21.5,21.5,
+Maruti Baleno,Maruti Suzuki,5.99,Petrol & CNG,Automatic & Manual,1197,22 to 23,76 to 88,5,4.5,1197.0,1197.0,1197.0,1197.0,,76.0,88.0,82.0,22.0,23.0,22.5,22.5,
+Maruti Swift,Maruti Suzuki,5.79,Petrol & CNG,Manual & Automatic,1197,25 to 26,69 to 80,5,4.6,1197.0,1197.0,1197.0,1197.0,,69.0,80.0,74.5,25.0,26.0,25.5,25.5,
+Maruti Brezza,Maruti Suzuki,8.26,Petrol & CNG,Automatic & Manual,1462,19 to 20,87 to 102,5,4.5,1462.0,1462.0,1462.0,1462.0,,87.0,102.0,94.5,19.0,20.0,19.5,19.5,
+Maruti Dzire,Maruti Suzuki,6.26,Petrol & CNG,Manual & Automatic,1197,25 to 26,69 to 80,5,4.8,1197.0,1197.0,1197.0,1197.0,,69.0,80.0,74.5,25.0,26.0,25.5,25.5,
+Maruti Victoris,Maruti Suzuki,10.5,"Petrol, Hybrid & CNG",Manual & Automatic,1462 to 1490,20 to 29,87 to 102,5,4.6,1462.0,1490.0,1476.0,1476.0,,87.0,102.0,94.5,20.0,29.0,24.5,24.5,
+Maruti Wagon R,Maruti Suzuki,4.99,Petrol & CNG,Manual & Automatic,998 to 1197,24 to 25,56 to 90,5,4.5,998.0,1197.0,1097.5,1097.5,,56.0,90.0,73.0,24.0,25.0,24.5,24.5,
+Maruti Ertiga,Maruti Suzuki,8.85,Petrol & CNG,Manual & Automatic,1462,20 to 21,87 to 102,7,4.6,1462.0,1462.0,1462.0,1462.0,,87.0,102.0,94.5,20.0,21.0,20.5,20.5,
+Maruti Alto K10,Maruti Suzuki,3.7,CNG & Petrol,Manual & Automatic,998,24 to 25,56 to 68,5,4.6,998.0,998.0,998.0,998.0,,56.0,68.0,62.0,24.0,25.0,24.5,24.5,
+Maruti XL6,Maruti Suzuki,11.57,Petrol & CNG,Manual & Automatic,1462,20 to 21,87 to 102,6,4.5,1462.0,1462.0,1462.0,1462.0,,87.0,102.0,94.5,20.0,21.0,20.5,20.5,
+Maruti Celerio,Maruti Suzuki,4.7,Petrol & CNG,Manual & Automatic,998,25 to 26,56 to 66,5,4.1,998.0,998.0,998.0,998.0,,56.0,66.0,61.0,25.0,26.0,25.5,25.5,
+Maruti e Vitara,Maruti Suzuki,13.49,Electric,Automatic,49 to 61,440 to 543,142 to 172,5,4.4,49.0,61.0,55.0,,55.0,142.0,172.0,157.0,440.0,543.0,491.5,,491.5
+Maruti S-Presso,Maruti Suzuki,3.5,CNG & Petrol,Manual & Automatic,998,24 to 25,56 to 68,5,4.5,998.0,998.0,998.0,998.0,,56.0,68.0,62.0,24.0,25.0,24.5,24.5,
+Maruti Jimny,Maruti Suzuki,12.39,Petrol,Manual & Automatic,1462,16 to 17,103,4,3.7,1462.0,1462.0,1462.0,1462.0,,103.0,103.0,103.0,16.0,17.0,16.5,16.5,
+Maruti Eeco,Maruti Suzuki,5.23,Petrol & CNG,Manual,1197,20,71 to 81,7,4.6,1197.0,1197.0,1197.0,1197.0,,71.0,81.0,76.0,20.0,20.0,20.0,20.0,
+Maruti Invicto,Maruti Suzuki,24.97,Hybrid,Automatic,1987  cc,23  kmpl,186,7,4.5,1987.0,1987.0,1987.0,1987.0,,186.0,186.0,186.0,23.0,23.0,23.0,23.0,
+Mahindra XUV 7XO,Mahindra,13.99,Petrol & Diesel,Manual & Automatic,1997 to 2184  cc,—,182 to 200,7,4.5,1997.0,2184.0,2090.5,2090.5,,182.0,200.0,191.0,,,,,
+Mahindra Scorpio N,Mahindra,13.49,Petrol & Diesel,Manual & Automatic,1997 to 2184,—,130 to 200,7,4.7,1997.0,2184.0,2090.5,2090.5,,130.0,200.0,165.0,,,,,
+Mahindra Thar Roxx,Mahindra,12.52,Petrol & Diesel,Manual & Automatic,1997 to 2184,12 to 15,150 to 174,5,4.7,1997.0,2184.0,2090.5,2090.5,,150.0,174.0,162.0,12.0,15.0,13.5,13.5,
+Mahindra XUV 3XO,Mahindra,7.79,Petrol & Diesel,Manual & Automatic,1197 to 1497,18 to 21,110 to 129,5,4.7,1197.0,1497.0,1347.0,1347.0,,110.0,129.0,119.5,18.0,21.0,19.5,19.5,
+Mahindra Thar,Mahindra,10.32,Diesel & Petrol,Manual & Automatic,1497 to 2184,—,117 to 150,4,4.6,1497.0,2184.0,1840.5,1840.5,,117.0,150.0,133.5,,,,,
+Mahindra BE 6,Mahindra,18.9,Electric,Automatic,59 to 79,557 to 683,228 to 282,5,4.7,59.0,79.0,69.0,,69.0,228.0,282.0,255.0,557.0,683.0,620.0,,620.0
+Mahindra Scorpio,Mahindra,13.37,Diesel,Manual,2184,—,130,7,4.8,2184.0,2184.0,2184.0,2184.0,,130.0,130.0,130.0,,,,,
+Mahindra XEV 9S,Mahindra,20.65,Electric,Automatic,59 to 79  kWh,—,228 to 282,7,4.6,59.0,79.0,69.0,,69.0,228.0,282.0,255.0,,,,,
+Mahindra Bolero,Mahindra,8.49,Diesel,Manual,1493,—,75,7,4.6,1493.0,1493.0,1493.0,1493.0,,75.0,75.0,75.0,,,,,
+Mahindra XEV 9e,Mahindra,21.9,Electric,Automatic,59 to 79,542 to 656,228 to 282,5,4.7,59.0,79.0,69.0,,69.0,228.0,282.0,255.0,542.0,656.0,599.0,,599.0
+Mahindra Bolero Neo,Mahindra,8.99,Diesel,Manual,1493,—,100,7,4.2,1493.0,1493.0,1493.0,1493.0,,100.0,100.0,100.0,,,,,
+Mahindra BE 6 FE,Mahindra,23.69,Electric,Automatic,79,653,282,5,5.0,79.0,79.0,79.0,,79.0,282.0,282.0,282.0,653.0,653.0,653.0,,653.0
+Mahindra XUV400,Mahindra,15.49,Electric,Automatic,34.5 to 39.4  kWh,375 to 456  km/charge,148,5,4.0,34.5,39.4,36.95,,36.95,148.0,148.0,148.0,375.0,456.0,415.5,,415.5
+Mahindra XUV 3XO EV,Mahindra,13.89,Electric,Automatic,39.4,—,147,5,4.7,39.4,39.4,39.4,,39.4,147.0,147.0,147.0,,,,,
+Mahindra Bolero Neo Plus,Mahindra,11.39,Diesel,Manual,2184  cc,—,118,9,4.7,2184.0,2184.0,2184.0,2184.0,,118.0,118.0,118.0,,,,,
+Mahindra Marazzo,Mahindra,14.06,Diesel,Manual,1497  cc,—,121,7,4.3,1497.0,1497.0,1497.0,1497.0,,121.0,121.0,121.0,,,,,
